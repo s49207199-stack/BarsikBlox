@@ -7,7 +7,7 @@
 👉 [Нажми сюда, чтобы играть!](https://barsikblox.netlify.app)
 
 ## 📱 Скачать APK
-(ссылка на APK, если есть)
+(https://github.com/s49207199-stack/BarsikBlox/releases/tag/BarsikBlox)
 
 ## 🐾 Что внутри
 - Блочный Барсик (в стиле R6).
